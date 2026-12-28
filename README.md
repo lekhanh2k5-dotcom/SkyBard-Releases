@@ -6,7 +6,7 @@
 
 ## Tải về
 
-- **Windows:** [tải bản mới nhất](https://github.com/lekhanh2k5-dotcom/SkyBard-Releases/releases/latest), chọn tệp `SkyBard-x.y.z-Setup.exe` trong mục Assets.
+- **Windows:** [tải bản mới nhất](https://github.com/skybard-app/SkyBard-Releases/releases/latest), chọn tệp `SkyBard-x.y.z-Setup.exe` trong mục Assets.
 - **Android:** [SkyBard trên Google Play](https://play.google.com/store/apps/details?id=com.skybard.mobile).
 - **Kho sheet trên web:** https://kchip-sky.web.app
 
@@ -43,7 +43,7 @@ Góp ý và hỗ trợ: kchipdk@gmail.com
 
 ### Download
 
-- **Windows:** [download the latest version](https://github.com/lekhanh2k5-dotcom/SkyBard-Releases/releases/latest) and pick `SkyBard-x.y.z-Setup.exe` under Assets.
+- **Windows:** [download the latest version](https://github.com/skybard-app/SkyBard-Releases/releases/latest) and pick `SkyBard-x.y.z-Setup.exe` under Assets.
 - **Android:** [SkyBard on Google Play](https://play.google.com/store/apps/details?id=com.skybard.mobile).
 - **Sheet library on the web:** https://kchip-sky.web.app
 
